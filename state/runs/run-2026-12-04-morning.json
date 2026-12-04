@@ -1,0 +1,85 @@
+{
+ "ts": "2026-12-04T11:40:03Z",
+ "date": "2026-12-04",
+ "kind": "morning",
+ "scanned": 1445,
+ "kept": 8,
+ "dropped_by_triage": 25,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 2,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [
+  {
+   "company": "NVIDIA",
+   "role": "AI and Quant Devtech Engineer New Grad \ud83c\udf93",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894?utm_source=Simplify&ref=Simplify",
+   "why": "NVIDIA AI devtech new grad 2027, CA/NYC"
+  }
+ ],
+ "untriaged": [],
+ "errors": [
+  "sheet read/write blocked by proxy; see digest"
+ ],
+ "manual_sources": [
+  {
+   "company": "Google",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Tesla",
+   "url": "https://www.tesla.com/careers/search/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+   "type": "careers-page"
+  },
+  {
+   "company": "Groq",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Meta",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Mistral",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Modular",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Reflection",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SambaNova",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SSI",
+   "url": "",
+   "type": "careers-page"
+  }
+ ],
+ "digest": "DUE SOON (48h): Steadyworks (Founding Research Engineer, RL envs) co-founder chat proposed Sun 2026-12-06 2 or 3PM PT \u2014 you already replied 12-03; confirm the slot.\n\u2605 Apply first: NVIDIA \u2014 AI and Quant Devtech Engineer New Grad 2027 (CA/NYC; fit 4, 2027 grad cohort; eligibility unverified \u2014 fetch blocked) ; OpenAI \u2014 Software Engineer, Backend - Dots (LinkedIn alert, fit 4, Tier M; location/new-grad unverified)\nNew: 8 to add (2 NVIDIA + 1 Meta from lists, 5 from alerts); 25 dropped by triage; 2 mail events (unmatched)\nOA/interview: humans& \u2014 Meet the Team on-site held 12-03, take-home submitted, you replied 12-04, awaiting decision. Steadyworks \u2014 see DUE SOON. (No sheet row matched either; both would be appended as unmatched-update rows.)\nFollow-ups due: none checked (sheet unreadable)\nErrors: (1) SHEET NOT READ OR WRITTEN: script.google.com and docs.google.com are blocked by the egress proxy; Drive connector returned only a 20-row sample, so known.txt/open_oas/sheet_index were empty (dedupe relied on state/seen.txt only; mail cross-check had no open-OA list). Sheet appends below are NOT in the tracker \u2014 paste by hand. (2) 31 ATS feeds proxy-blocked (Anyscale, Baseten, Cerebras, Cohere, CoreWeave, Databricks, etched, Fireworks, Kodiak, Lambda, Mercor, Modal, nuro, Scale, Snowflake, Together, Waymo, Zoox, Abridge, Anthropic, Cognition, Decagon, OpenAI, ElevenLabs, Microsoft, Perplexity, Cursor, Glean, xAI, Thinking Machines, Cartesia) and 11 careers-page rows unfetched (Google, Tesla, Apple, Groq, Meta, Mistral, Modular, NVIDIA, Reflection, SambaNova, SSI) \u2014 big coverage gap today. Fix: allow script.google.com, docs.google.com and ATS API hosts in the environment network policy. (3) newgrad-check: all 5 fetches failed -> rows unverified_newgrad/unclear. (4) Alert-role rows use mail permalinks as Link; the LinkedIn digest's Stripe 'Backend / API Engineer, Radar' was dropped by triage.\n\nPaste-ready TSV (tab, Date Added, Company, Role, Location, Link, Source, Fit, Comp, Flags, Status, OA Deadline, Last Email):\nSWE\t2026-12-04\tMeta\tSoftware Engineer - Systems\tBellevue, WA\thttps://www.metacareers.com/jobs/1515325607094247\tspeedyapply\t3\t\tstale\tNot Applied\t\t\nHFT\t2026-12-04\tNVIDIA\tAI and Quant Devtech Engineer New Grad \ud83c\udf93\tCalifornia NYC\thttps://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894?utm_source=Simplify&ref=Simplify\tsimplify\t4\t\t\tNot Applied\t\t\nSWE\t2026-12-04\tNVIDIA\tC++ Software Engineer New Grad - Chip Design Tools\tUnited States\thttps://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661?utm_source=Simplify&ref=Simplify\tsimplify\t3\t\t\tNot Applied\t\t\nSWE\t2026-12-04\tFluidstack\tSoftware Engineer, Cloud Infrastructure\t\thttps://mail.google.com/mail/u/0/?r=1-fluidstack#all/1a23deaf51f8dda3\tmail-alert\t3\t\tlocation_unknown;unverified_company;unverified_newgrad\tNot Applied\t\t\nSWE\t2026-12-04\tOpenAI\tSoftware Engineer, Backend - Dots\t\thttps://mail.google.com/mail/u/0/?r=2-openai#all/1a23deaf51f8dda3\tmail-alert\t4\t\tlocation_unknown;unverified_newgrad\tNot Applied\t\t\nSWE\t2026-12-04\tStripe\tAI Engineer\t\thttps://mail.google.com/mail/u/0/?r=3-stripe#all/1a23deaf51f8dda3\tmail-alert\t3\t\tlocation_unknown;unverified_newgrad\tNot Applied\t\t\nSWE\t2026-12-04\tAnde\tSoftware Engineer, AI\t\thttps://mail.google.com/mail/u/0/?r=5-ande#all/1a23deaf51f8dda3\tmail-alert\t3\t\tlocation_unknown;unverified_company;unverified_newgrad\tNot Applied\t\t\nSWE\t2026-12-04\tHebbia\tBackend Engineer, Agent Collaboration Platform\t\thttps://mail.google.com/mail/u/0/?r=6-hebbia#all/1a23deaf51f8dda3\tmail-alert\t3\t\tlocation_unknown;unverified_company;unverified_newgrad\tNot Applied\t\t\nSWE\t2026-12-04\thumans&\t\t\t\tmail\t\t\tunmatched-update\tInterview scheduled\t\thttps://mail.google.com/mail/u/0/#all/1a22e2b3003e143c\nSWE\t2026-12-04\tSteadyworks\tFounding Research Engineer, RL environments and evals\t\t\tmail\t\t\tunmatched-update\tInterview scheduled\t2026-12-06\thttps://mail.google.com/mail/u/0/#all/1a1a7840d97ab2e3"
+}
