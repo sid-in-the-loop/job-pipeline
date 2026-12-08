@@ -1,0 +1,115 @@
+{
+ "ts": "2026-12-08T11:39:13Z",
+ "date": "2026-12-08",
+ "kind": "morning",
+ "scanned": 1489,
+ "kept": 6,
+ "dropped_by_triage": 39,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 1,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [
+  {
+   "company": "Microsoft",
+   "role": "Software Engineering - CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+   "why": "Microsoft CoreAI, Tier M; experience level unverified"
+  }
+ ],
+ "untriaged": [],
+ "errors": [
+  "ats:Anyscale: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Baseten: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cerebras: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cohere: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:CoreWeave: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Databricks: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:etched: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Fireworks AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Kodiak: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Lambda: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Mercor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Modal: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:nuro: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Scale AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Snowflake: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Together AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Waymo: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Zoox: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Abridge: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Anthropic: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cognition AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Decagon: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:OpenAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:ElevenLabs: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Microsoft: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Perplexity: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cursor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Glean: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:xAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Thinking Machines: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cartesia: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+ ],
+ "manual_sources": [
+  {
+   "company": "Google",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Tesla",
+   "url": "https://www.tesla.com/careers/search/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+   "type": "careers-page"
+  },
+  {
+   "company": "Groq",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Meta",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Mistral",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Modular",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Reflection",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SambaNova",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SSI",
+   "url": "",
+   "type": "careers-page"
+  }
+ ],
+ "digest": "\u2605 Apply first: Microsoft \u2014 Software Engineering - CoreAI (Redmond; Tier M, fit 4; experience level UNVERIFIED \u2014 check posting)\nNew: 6 added (0 from signals/ATS, 3 from lists, 3 from alerts); 39 dropped by triage; 34 candidates + 11 alert roles triaged, 1489 scanned\nOA/interview: humans& \u2014 interview process: onsite was Dec 3, take-home submitted, you sent a check-in 12-07; awaiting decision, no deadline. Row not matched on sheet (shown as append below; change row: humans& \u2192 Status \"Interview scheduled\" / Last Email https://mail.google.com/mail/u/0/#all/1a22e2b3003e143c). No OAs/rejections in last 2 days.\nFollow-ups due: none detected (Referrals tab empty in sample).\nErrors: (1) sheets_writer host script.google.com BLOCKED by agent proxy (403) \u2014 sheet NOT written, and full sheet read failed; Drive connector returned only a ~19-row sample per tab, so known.txt/open_oas/sheet_index were empty (deduped against state/seen.txt only; possible dupes of existing rows, no open-OA cross-check). (2) 31 ATS feeds blocked by proxy 403 (ashby/greenhouse/lever/Microsoft API: Anyscale, Baseten, Cerebras, Cohere, CoreWeave, Databricks, etched, Fireworks, Kodiak, Lambda, Mercor, Modal, nuro, Scale, Snowflake, Together, Waymo, Zoox, Abridge, Anthropic, Cognition, Decagon, OpenAI, ElevenLabs, Microsoft, Perplexity, Cursor, Glean, xAI, Thinking Machines, Cartesia); only speedyapply+simplify scanned; web fallback not run. 11 manual careers sources unfetched (Google, Tesla, Apple, Groq, Meta, Mistral, Modular, NVIDIA, Reflection, SambaNova, SSI). (3) 3 mail-alert rows have only Gmail permalinks, unverified (newgrad-check couldn't fetch) \u2014 flagged unverified_newgrad. Alert from thread 1a250ccf9a3506f4 had no company, skipped; classmate-forwarded Balerion thread skipped. Fallbacks used: sheet appends as paste-ready TSV below.\nSHEET APPENDS (paste-ready TSV; tab-separated):\n[SWE] cols: Company, Role, Location, Link, Status, Date Added, Source, Fit, Comp, Flags, OA Deadline, Last Email, Notes\nMicrosoft\tSoftware Engineering - CoreAI\tRedmond, WA\thttps://apply.careers.microsoft.com/careers/job/1970393557114914\tNot Applied\t2026-12-08\tspeedyapply\t4\t\t\t\t\t\nAdobe\tResearch Scientist New Grad \ud83c\udf93\tSan Jose, CA\thttps://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587?utm_source=Simplify&ref=Simplify\tNot Applied\t2026-12-08\tsimplify\t3\t\t\t\t\t\nOpenAI\tApplied AI Engineer, Enterprise\t\thttps://mail.google.com/mail/u/0/?r=3-openai#all/1a252f24a083df14\tNot Applied\t2026-12-08\tmail-alert\t3\t\tunverified_newgrad\t\t\t\nSnowflake\tSoftware Engineer - SnowConvert AI\t\thttps://mail.google.com/mail/u/0/?r=8-snowflake#all/1a24d5e0ccb1d764\tNot Applied\t2026-12-08\tmail-alert\t3\t\tunverified_newgrad\t\t\t\nOpenAI\tSoftware Engineer, Identity Infrastructure\t\thttps://mail.google.com/mail/u/0/?r=10-openai#all/1a24c1477282db1c\tNot Applied\t2026-12-08\tmail-alert\t3\t\tunverified_newgrad\t\t\t\nhumans&\t\t\t\tInterview scheduled\t2026-12-08\tmail\t\t\tunmatched-update\t\thttps://mail.google.com/mail/u/0/#all/1a22e2b3003e143c\t\n\n[MLE] cols: Company, Role, Location, Link, Status, Date Added, Source, Fit, Comp, Flags, OA Deadline, Last Email, Notes\nMachina Cognita Technologies\tJunior Machine Learning Engineer\tCarlsbad, CA\thttps://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true&utm_source=Simplify&ref=Simplify\tNot Applied\t2026-12-08\tsimplify\t3\t\tlow_signal_company\t\t\t\n"
+}
