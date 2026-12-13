@@ -1,0 +1,21 @@
+{
+ "ts": "2026-12-13T22:09:07Z",
+ "date": "2026-12-13",
+ "kind": "weekly",
+ "scanned": null,
+ "kept": 0,
+ "dropped_by_triage": 0,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 2,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [],
+ "untriaged": [],
+ "errors": [],
+ "manual_sources": [],
+ "digest": "DUE SOON (48h): none with a deadline. Steadyworks: you replied 2026-12-12 to the recruiter's Mon/Tue follow-up slot request, so nothing is owed. Prep for that call. No OA deadlines open.\n\nFUNNEL (partial): the tracker read through the Drive connector is a ~20-row sample per tab (SWE ~402 rows, MLE ~100, HFT ~12, Referrals 0 rows), all \"Not Applied\", so applications to responses to OA to interview ratios and Applied rows stale >14d are NOT computable. From the 8-day mail sweep: 0 OA, 1 interview thread (Steadyworks), 1 rejection (humans&, post-interview, 2026-12-08, you had replied), 1 informational recruiter reply (Magic), 51 alert roles (not triaged in the weekly).\nSCAN HEALTH (last 7 morning runs, 12-07 to 12-13): scanned 1428-1491/day, kept 2/6/20/3/37/18/11, dropped by triage 7/39/102/56/87/27/37, dropped by verify 0. The same 31 ATS feeds failed with proxy 403 on all 7 runs; 11 careers-page sources are never walked (Google, Tesla, Apple, Groq, Meta, Mistral, Modular, NVIDIA, Reflection, SambaNova, SSI). Every kept row comes from speedyapply/simplify/alerts.\nWATCHLIST: 0 rows added (signal-sync reached nothing; recruitinginsights.xyz is blocked). PRUNE: none proposed. Every ATS row shows Last Hit 2026-10-01 (73 days) or blank, but that is because the feeds are unreachable, not because the companies went quiet. REPAIR list, failing rung = network allow-list (proxy 403) for api.ashbyhq.com, boards-api.greenhouse.io, api.lever.co, apply.careers.microsoft.com, script.google.com, recruitinginsights.xyz. Careers-page rows with blank Last Hit (Groq, Meta, Modular, SambaNova, SSI, Google, Tesla) need a manual walk; Google is off-limits per robots.txt.\nNUDGES: none drafted. Referrals tab is empty, so no follow-up is overdue. Log sent outreach there so this check has something to read.\nCHANGE ROWS (sheet NOT written; writer blocked). Appends flagged unmatched-update because the index was empty. Check for existing rows first:\n- humans&: set Status \"Reject\" (https://mail.google.com/mail/u/0/#all/1a256b6ac97e566f). Last week's digest had set it to Interview scheduled.\n- Steadyworks \"Founding Research Engineer, RL environments and evals\": set Status \"Interview scheduled\" (https://mail.google.com/mail/u/0/#all/1a25a0dc10146f93)\nTSV (tab, Date Added, Company, Role, Link, Source, Fit, Status, OA Deadline, Last Email, Flags):\nSWE\t2026-12-13\thumans&\t\t\tmail\t\tReject\t\thttps://mail.google.com/mail/u/0/#all/1a256b6ac97e566f\tunmatched-update\nSWE\t2026-12-13\tSteadyworks\tFounding Research Engineer, RL environments and evals\t\tmail\t\tInterview scheduled\t\thttps://mail.google.com/mail/u/0/#all/1a25a0dc10146f93\tunmatched-update\n\nNEXT WEEK: This pipeline is running blind. The environment's network policy blocks the ATS APIs, the sheets writer and ProcTracker, so only the public lists and email alerts feed it, nothing reaches the sheet, and the high-priority ML-infra startups (Tier M) have not been scanned since 2026-10-01. Fix the allow-list first. Nothing else this week is worth more. Then paste state/pending_sheet_appends_*.tsv into the sheet. Change the sheet read to a full export through the writer or Drive CSV export, because the 20-row sample leaves dedupe and the funnel empty. Log Applied statuses and outreach so the funnel can be measured at all.\n\nErrors:\n- Sheet NOT written: script.google.com blocked (403), so sheets_writer was unreachable. 2 change rows are listed above as TSV.\n- signal-sync: recruitinginsights.xyz blocked (403); empty signals.\n- Sheet read via Drive connector truncated to a sample; known.txt, open_oas.csv and sheet_index.csv were empty, so the open-OA cross-check could not run and updates could not be aimed at rows.\n- 31 ATS feeds and 11 careers-page sources unscanned (see above).\n- 51 mail alert roles were not triaged in the weekly.\n- No Calendar entries (no deadlines).\n",
+ "signals": []
+}
