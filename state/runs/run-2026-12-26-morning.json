@@ -1,0 +1,115 @@
+{
+ "ts": "2026-12-26T11:40:24Z",
+ "date": "2026-12-26",
+ "kind": "morning",
+ "scanned": 1452,
+ "kept": 5,
+ "dropped_by_triage": 65,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 0,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer - Machine Learning/Automated Reasoning - Early Career - 2027 - US",
+   "url": "https://www.amazon.jobs/jobs/10637561/apply",
+   "why": "Amazon ML SDE, 2027 early-career; Tier A brand, ML role; Seattle US"
+  }
+ ],
+ "untriaged": [],
+ "errors": [
+  "ats:Anyscale: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Baseten: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cerebras: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cohere: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:CoreWeave: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Databricks: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:etched: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Fireworks AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Kodiak: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Lambda: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Mercor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Modal: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:nuro: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Scale AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Snowflake: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Together AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Waymo: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Zoox: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Abridge: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Anthropic: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cognition AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Decagon: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:OpenAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:ElevenLabs: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Microsoft: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Perplexity: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cursor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Glean: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:xAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Thinking Machines: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cartesia: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+ ],
+ "manual_sources": [
+  {
+   "company": "Google",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Tesla",
+   "url": "https://www.tesla.com/careers/search/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+   "type": "careers-page"
+  },
+  {
+   "company": "Groq",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Meta",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Mistral",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Modular",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Reflection",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SambaNova",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SSI",
+   "url": "",
+   "type": "careers-page"
+  }
+ ],
+ "digest": "\u2605 Apply first: Amazon \u2014 SDE ML/Automated Reasoning Early Career 2027 (Seattle; Tier A brand, ML role, fit 4) https://www.amazon.jobs/jobs/10637561/apply\nNew: 5 added (0 from signals/ATS, 4 from lists, 1 from alerts); 65 dropped by triage (1452 scanned, 1386 deduped)\nOA/interview: none (mail-sweep: 0 OA, 0 interview; 4 alert roles, only Lilac Solutions Applied AI Engineer kept \u2014 unverified, link is a Gmail permalink not a posting)\nFollow-ups due: none known (sheet open-OA rows could not be read in full)\nErrors:\n- SHEET NOT WRITTEN: sheets_writer host (script.google.com) blocked by network policy (403). Appends below as paste-ready TSV (tab, Company, Role, Location, Link, Status, Date Added, Source, Fit, Comp, Flags):\nMLE\tAmazon\tSoftware Development Engineer - Machine Learning/Automated Reasoning - Early Career - 2027 - US\tSeattle, WA\thttps://www.amazon.jobs/jobs/10637561/apply\tNot Applied\t2026-12-26\tspeedyapply\t4\t\t\nSWE\tCorvus AI\tSoftware Engineer\tNew York City, NY\thttps://app.dover.io/apply/job/c4e44d44-219f-47c1-9eb5-71baca6523dd/\tNot Applied\t2026-12-26\tspeedyapply\t3\t\t\nSWE\tHorizon Intelligence Labs\tAI Software Engineer\tCambridge, MA\thttps://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7\tNot Applied\t2026-12-26\tspeedyapply\t3\t\t\nSWE\tZettaSquared\tForward Engineer / AI Developer - College Graduate Program\tHouston, TX\thttps://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc\tNot Applied\t2026-12-26\tspeedyapply\t3\t\tstale\nSWE\tLilac Solutions\tApplied AI Engineer\t\thttps://mail.google.com/mail/u/0/?r=4-lilac-solutions?r=4-lilac-solutions#all/1a2a87b63d1431cc\tNot Applied\t2026-12-26\tmail-alert\t3\t\tunverified_newgrad\n- Sheet read fell back to Drive connector, which returned only ~20 sample rows per tab with truncated links: open_oas.csv/sheet_index.csv/known.txt were empty; dedupe relied on state/seen.txt ledger only (5870 keys, 42 watchlist rows). Any OA/interview updates on existing rows would not have been matched.\n- 31 ATS feeds failed (proxy blocked ashbyhq, greenhouse, lever, microsoft hosts): Anyscale, Baseten, Cerebras, Cohere, CoreWeave, Databricks, etched, Fireworks AI, Kodiak, Lambda, Mercor, Modal, nuro, Scale AI, Snowflake, Together AI, Waymo, Zoox, Abridge, Anthropic, Cognition AI, Decagon, OpenAI, ElevenLabs, Microsoft, Perplexity, Cursor, Glean, xAI, Thinking Machines, Cartesia. Tier-1 startup coverage was ~nil today. Manual careers pages not checked (Google, Tesla, Apple, Groq, Meta, Mistral, Modular, NVIDIA, Reflection, SambaNova, SSI).\n- No Calendar entries made; ledger/verification: newgrad-check could not fetch the one queued mail-alert row (unclear).\n- Fix: allow script.google.com, api.ashbyhq.com, boards-api.greenhouse.io, api.lever.co in the environment network policy.\n"
+}
