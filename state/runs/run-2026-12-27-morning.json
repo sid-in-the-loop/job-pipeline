@@ -1,0 +1,109 @@
+{
+ "ts": "2026-12-27T11:40:01Z",
+ "date": "2026-12-27",
+ "kind": "morning",
+ "scanned": 1457,
+ "kept": 14,
+ "dropped_by_triage": 28,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 0,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [],
+ "untriaged": [],
+ "errors": [
+  "ats:Anyscale: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Baseten: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cerebras: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cohere: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:CoreWeave: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Databricks: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:etched: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Fireworks AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Kodiak: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Lambda: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Mercor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Modal: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:nuro: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Scale AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Snowflake: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Together AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Waymo: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Zoox: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Abridge: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Anthropic: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cognition AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Decagon: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:OpenAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:ElevenLabs: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Microsoft: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Perplexity: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cursor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Glean: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:xAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Thinking Machines: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cartesia: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "sheets_writer blocked; sheet read degraded"
+ ],
+ "manual_sources": [
+  {
+   "company": "Google",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Tesla",
+   "url": "https://www.tesla.com/careers/search/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+   "type": "careers-page"
+  },
+  {
+   "company": "Groq",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Meta",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Mistral",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Modular",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Reflection",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SambaNova",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SSI",
+   "url": "",
+   "type": "careers-page"
+  }
+ ],
+ "digest": "\u2605 Apply first: none \u2014 0 stars today (all alert-sourced rows are unverified, so none can be starred).\nNew: 14 added (0 from signals/ATS, 1 from lists [TetraMem], 13 from alerts); 28 dropped by triage. Best unverified: Anthropic (Research Eng, Tokens / Alignment Science), ElevenLabs Research Engineer \u2014 fit 5, eligibility unchecked.\nOA/interview: none (mail sweep found no OA, interview, rejection, ack or recruiter mail in the last 2 days).\nFollow-ups due: none known (open-OA list unavailable, see Errors).\nErrors: (1) SHEET NOT WRITTEN \u2014 script.google.com (sheets_writer) is blocked by the session network policy (proxy 403); appends are pasted below as TSV. (2) Sheet READ was degraded: Drive connector returned only a ~20-row sample per tab with truncated links, so known.txt / open_oas.csv / sheet_index.csv were empty; dedupe relied on state/seen.txt only, and open OAs/DUE SOON could not be cross-checked \u2014 possible miss of existing-process updates; duplicates of rows already on the sheet are possible. (3) 31 ATS feeds failed (proxy 403 on ashbyhq/greenhouse/lever/microsoft hosts: Anyscale, Baseten, Cerebras, Cohere, CoreWeave, Databricks, etched, Fireworks AI, Kodiak, Lambda, Mercor, Modal, nuro, Scale AI, Snowflake, Together AI, Waymo, Zoox, Abridge, Anthropic, Cognition AI, Decagon, OpenAI, ElevenLabs, Microsoft, Perplexity, Cursor, Glean, xAI, Thinking Machines, Cartesia) + 11 manual careers pages not fetched (Google, Tesla, Apple, Groq, Meta, Mistral, Modular, NVIDIA, Reflection, SambaNova, SSI) \u2014 today's scan covered list sources only. (4) jobright.ai does not resolve, so newgrad-check could not verify the 13 queued rows (all unclear/unverified_newgrad). Fix: allow script.google.com, jobright.ai, ashbyhq/greenhouse/lever hosts in the environment network settings. (5) Mail-sweep noted one IBM alert title with two titles run together.\n\nAppends (TSV, tab-separated, columns: Company | Role | Location | Link | Status | Date Added | Source | Fit | Comp | Flags | OA Deadline | Last Email | Notes):\n[SWE tab \u2014 paste at next empty row]\nTetraMem\tSoftware Engineer 1 - Compiler & Runtime\tSan Jose, CA\thttps://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply?utm_source=Simplify&ref=Simplify\tNot Applied\t2026-12-27\tsimplify\t3\t\t\t\t\t\nTTN Talent\tResearch Engineer, AI Safety & Evaluations\t\thttps://jobright.ai/jobs/info/6b301b23253dbcd7bb023a43?r=1-ttn-talent\tNot Applied\t2026-12-27\tmail-alert\t3\t\tlow_signal_company;unverified_newgrad\t\t\t\nElevenLabs\tResearch Engineer\t\thttps://jobright.ai/jobs/info/6acbb338e7a1d9333210cdad?r=3-elevenlabs\tNot Applied\t2026-12-27\tmail-alert\t5\t\tunverified_newgrad\t\t\t\nAnthropic\tResearch Engineer / Research Scientist, Tokens\t\thttps://jobright.ai/jobs/info/6a417ef5b526a24fc3131a50?r=7-anthropic\tNot Applied\t2026-12-27\tmail-alert\t5\t\tunverified_newgrad\t\t\t\nAnthropic\tResearch Engineer / Scientist, Alignment Science\t\thttps://jobright.ai/jobs/info/682e00a34e976e327e30cae6?r=15-anthropic\tNot Applied\t2026-12-27\tmail-alert\t5\t\tunverified_newgrad\t\t\t\nTanium\tAI Research Scientist\t\thttps://jobright.ai/jobs/info/6ad8e905950ef68d5184b59c?r=16-tanium\tNot Applied\t2026-12-27\tmail-alert\t3\t\tunverified_newgrad\t\t\t\nUpstart\tApplied Scientist\t\thttps://jobright.ai/jobs/info/6af4cc569144106c56a21700?r=17-upstart\tNot Applied\t2026-12-27\tmail-alert\t3\t\tunverified_newgrad\t\t\t\nHarmonic\tResearch Engineer\t\thttps://jobright.ai/jobs/info/677ff7c60e5dc55ae9d74faa?r=18-harmonic\tNot Applied\t2026-12-27\tmail-alert\t4\t\tunverified_newgrad\t\t\t\nAnthropic\tResearch Engineer, Life Sciences\t\thttps://jobright.ai/jobs/info/6a47c21a4f64ba41dcb575f5?r=22-anthropic\tNot Applied\t2026-12-27\tmail-alert\t4\t\tunverified_newgrad\t\t\t\nFactory\tSoftware Engineer, AI\t\thttps://jobright.ai/jobs/info/6a567036f7517b519ad55bd8?r=23-factory\tNot Applied\t2026-12-27\tmail-alert\t4\t\tunverified_newgrad\t\t\t\n[MLE tab \u2014 paste at next empty row]\nStrategic Matching\tMachine Learning Engineer\t\thttps://jobright.ai/jobs/info/6b30170a4eb7c84abddaa82e?r=2-strategic-matching\tNot Applied\t2026-12-27\tmail-alert\t3\t\tlow_signal_company;unverified_newgrad\t\t\t\nGotion Inc.\tMachine Learning Engineer\t\thttps://jobright.ai/jobs/info/6aea2fa61ba298c777770603?r=19-gotion-inc\tNot Applied\t2026-12-27\tmail-alert\t3\t\tunverified_newgrad\t\t\t\nTekPillar\u00ae\tMachine Learning Specialist\t\thttps://jobright.ai/jobs/info/6b2e245f253dbcd7bb021078?r=20-tekpillar\tNot Applied\t2026-12-27\tmail-alert\t3\t\tlow_signal_company;unverified_newgrad\t\t\t\nEvenUp\tMachine Learning Engineer\t\thttps://jobright.ai/jobs/info/6ad9134f950ef68d5184dc10?r=21-evenup\tNot Applied\t2026-12-27\tmail-alert\t3\t\tunverified_newgrad\t\t\t\n"
+}
