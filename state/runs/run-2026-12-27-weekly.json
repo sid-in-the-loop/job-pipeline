@@ -1,0 +1,25 @@
+{
+ "ts": "2026-12-27T22:12:09Z",
+ "date": "2026-12-27",
+ "kind": "weekly",
+ "scanned": null,
+ "kept": 0,
+ "dropped_by_triage": 0,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 0,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [],
+ "untriaged": [],
+ "errors": [
+  "sheets_writer unreachable (script.google.com proxy 403); tracker read via Drive connector returned only a 20-row sample per tab",
+  "signal-sync unreachable (recruitinginsights.xyz proxy 403)",
+  "31+ ATS feeds failing 403 in proxy (seen in every morning run)"
+ ],
+ "manual_sources": [],
+ "digest": "WEEKLY REVIEW 2026-12-27\n\nDUE SOON (48h): none known. mail-sweep (8-day wide window) returned 0 events: no OA, interview, rejection or recruiter mail. No deadlines on file.\n\nFUNNEL: tracker has 515 lane rows (SWE 402, MLE 100, HFT 12; Referrals empty). Samples show every row 'Not Applied'. Applied 0 -> responses 0 -> OA 0 -> interview 0. Full-sheet counts are unverified because the writer was unreachable and the Drive read only exposed samples. Applied >14d stale: none. Referrals empty, so no overdue follow-ups and no nudges drafted.\n\nSCAN HEALTH (last 7 morning runs, 12-21..12-27): kept 5/5/6/7/4/5/14 of ~1400-1457 scanned; dropped by triage 4/10/36/30/48/65/28; dropped by verify 0. Every run reports the same ATS feed failures (403 from the agent proxy), so the watchlist lane is producing nothing; only the curated lists feed the pipeline. Updated rows: 0 in all runs.\n\nSIGNALS: signal-sync returned 0 (recruitinginsights.xyz proxy 403). No watchlist rows added.\n\nWATCHLIST: REPAIR, not prune: all 42 rows show Last Hit/Added 2026-10-01 (87 days) because their feeds cannot be fetched from this sandbox, not because the companies went quiet. Failing rung: network/proxy 403 on api.ashbyhq.com (19 ashby), boards-api.greenhouse.io (10), api.lever.co (1), Microsoft json-api (1); 11 careers-page rows are manual. Proposed prunes: none. Note Last Hit was never stamped for any feed since 10-01.\n\nDRAFTED NUDGES: none (no Referrals rows).\n\nNEXT WEEK: Biggest problem is not job flow but access: the proxy blocks the writer, ATS APIs and signal source, so for weeks no new row has reached the sheet via writer and the watchlist lane is dark. Allow script.google.com, api.ashbyhq.com, boards-api.greenhouse.io, api.lever.co, recruitinginsights.xyz in the environment network policy. Second, 515 rows sit at 'Not Applied' with zero applications logged: stop scanning and apply to the top fit 4-5 MLE/SWE rows (Quora, Together AI, ByteDance, Nuro, Anyscale); log them as Applied so the funnel and stale checks mean something. Third, the sheet is full of stale-flagged 10-01 rows; consider moving sources.posted_after forward.\n\nErrors: sheets_writer proxy 403 (no sheet write needed this run: 0 ops); signal-sync proxy 403; ATS feeds 403; tracker read limited to Drive-connector samples.",
+ "signals": []
+}
