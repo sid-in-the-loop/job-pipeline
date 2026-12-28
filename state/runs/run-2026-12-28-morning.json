@@ -1,0 +1,108 @@
+{
+ "ts": "2026-12-28T11:38:38Z",
+ "date": "2026-12-28",
+ "kind": "morning",
+ "scanned": 1480,
+ "kept": 2,
+ "dropped_by_triage": 19,
+ "dropped_by_verify": 0,
+ "verified_out": [],
+ "dropped_by_location": 0,
+ "location_out": [],
+ "updated": 0,
+ "ambiguous_matches": [],
+ "status_unwritable": [],
+ "stars": [],
+ "untriaged": [],
+ "errors": [
+  "ats:Anyscale: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Baseten: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cerebras: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cohere: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:CoreWeave: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Databricks: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:etched: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Fireworks AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Kodiak: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Lambda: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Mercor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Modal: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:nuro: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Scale AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Snowflake: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Together AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Waymo: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Zoox: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Abridge: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Anthropic: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cognition AI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Decagon: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:OpenAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:ElevenLabs: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Microsoft: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Perplexity: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cursor: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Glean: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:xAI: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Thinking Machines: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ats:Cartesia: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+ ],
+ "manual_sources": [
+  {
+   "company": "Google",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Tesla",
+   "url": "https://www.tesla.com/careers/search/",
+   "type": "careers-page"
+  },
+  {
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/search?location=united-states-USA",
+   "type": "careers-page"
+  },
+  {
+   "company": "Groq",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Meta",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Mistral",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Modular",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "Reflection",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SambaNova",
+   "url": "",
+   "type": "careers-page"
+  },
+  {
+   "company": "SSI",
+   "url": "",
+   "type": "careers-page"
+  }
+ ],
+ "digest": "\u2605 Apply first: none today (0 starred).\nNew: 2 found (0 signals/ATS, 2 from lists, 0 alerts); 19 dropped by triage. Both are fit 3, SWE tab, NOT written to the sheet (see Errors). Paste-ready TSV (Date Added, Company, Role, Location, Link, Source, Fit, Comp, Flags, Status):\n2026-12-28\tSigned Talent\tFounding Software Engineer\tNew York City, NY\thttps://app.dover.io/apply/job/73903e9a-8eb3-4215-98b0-4a27c92f192c/\tspeedyapply\t3\t\t\tNot Applied\n2026-12-28\tQumulo\tSoftware Development Engineer - New Grad / Entry Level\tSeattle, WA\thttps://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc\tspeedyapply\t3\t\tstale\tNot Applied\nOA/interview: none (mail-sweep found 0 events; open-OA cross-check was empty because the sheet could not be fully read).\nFollow-ups due: none known.\nErrors: (1) sheets_writer host script.google.com is blocked by the proxy (403) -> sheet write skipped, appends given as TSV above. (2) Sheet read fell back to the Drive connector, which returned only a ~20-row sample per tab, so run/known.txt, sheet_index.csv and open_oas.csv were empty; dedupe relied on state/seen.txt only (manual sheet rows could resurface; DUE SOON could not be computed from the sheet). (3) 30 watchlist ATS feeds blocked by proxy 403 (Anyscale, Baseten, Cerebras, Cohere, CoreWeave, Databricks, Etched, Fireworks, Kodiak, Lambda, Mercor, Modal, Nuro, Scale, Snowflake, Together, Waymo, Zoox, Abridge, Anthropic, Cognition, Decagon, OpenAI, ElevenLabs, Microsoft, Perplexity, Cursor, Glean, xAI, Thinking Machines, Cartesia) and 11 careers-page rows unfetched (Google, Tesla, Apple, Groq, Meta, Mistral, Modular, NVIDIA, Reflection, SambaNova, SSI): the highest-priority startup tier was NOT scanned today. Fix: allow script.google.com and the ATS hosts (boards-api.greenhouse.io, api.lever.co, api.ashbyhq.com) in this environment's network policy. (4) No Calendar action taken."
+}
